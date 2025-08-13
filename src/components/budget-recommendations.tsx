@@ -1,11 +1,11 @@
 'use client';
 
 import { useState } from 'react';
-import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "./card";
-import { Button } from "./button";
+import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/components/ui/card";
+import { Button } from "@/components/ui/button";
 import { Loader2, Sparkles } from "lucide-react";
 import { getBudgetRecommendations } from "@/actions/spendwise";
-import { Alert, AlertDescription, AlertTitle } from './alert';
+import { Alert, AlertDescription, AlertTitle } from '@/components/ui/alert';
 
 export default function BudgetRecommendations() {
     const [loading, setLoading] = useState(false);
